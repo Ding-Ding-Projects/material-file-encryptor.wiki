@@ -19,4 +19,3 @@ All 210 complete-surface rows remain unverified; full editors/settings/motion/gu
 ### 交接
 
 雲端建置會繼續用兩個根目錄入口，修正後嘅真正 Framework 回傳值已獨立核對，但正式建置仍然要等各自結果。網站207個檔案同6,596個內部連結已核對，歷史畫面標示已發布；目前重建畫面、已安裝更新同完整功能仍然未完成。所有原圖同失敗紀錄保留，唔會將來源檢查當成真正安裝驗收。
-
